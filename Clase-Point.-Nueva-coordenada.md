@@ -1,2 +1,1 @@
-# Clase point
-Añadir una nueva coordenada, pasara de tener 2 a tener 3 coordenadas
+Clase point. Añadir una nueva coordenada, pasara de tener 2 a tener 3 coordenadas
